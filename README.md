@@ -11,7 +11,11 @@ Cada norma é um arquivo Markdown, com um cabeçalho YAML que traz título, tipo
 | `constituicao.md` | Constituição Federal |
 | `federal/<tipo>/<ano>/` | Leis, decretos, medidas provisórias, resoluções do Congresso e outros atos |
 | `reguladores/<orgao>/<tipo>/<ano>/` | Portarias, resoluções e instruções de ministérios, agências e conselhos |
+| [`reguladores/rfb/<ano>/<mês>/`](reguladores/rfb/README.md) | Atos da Receita Federal |
+| [`reguladores/anvisa/resolucoes/<ano>/<mês>/`](reguladores/anvisa/resolucoes/README.md) | Resoluções da Anvisa, pelo mês da publicação |
+| [`reguladores/ms/portarias/<ano>/<mês>/`](reguladores/ms/portarias/README.md) | Portarias do Ministério da Saúde, pelo mês da publicação |
 | `jurisprudencia/<tribunal>/` | Súmulas e teses vinculantes |
+| [`jurisprudencia/stf/controle-concentrado/<classe>/`](jurisprudencia/stf/controle-concentrado/README.md) | Processos ADI (por faixa de número), ADPF, ADC e ADO |
 | `tratados/` | Tratados internacionais |
 
 O arquivo `_falhas.jsonl`, quando existe, lista o que não pôde ser obtido, com o motivo.
